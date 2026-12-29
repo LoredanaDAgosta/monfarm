@@ -14,117 +14,128 @@ import SectionCenter from '../components/SectionCenter.astro';
 >
   <PageHeader title="A chi è rivolto" />
 
-  <FullImage
-    src="/images/a-chi-e-rivolto/a-chi-1.webp"
-    alt="Scalinata immersa nella vegetazione rigogliosa"
-    height="var(--image-tall-height)"
-  />
+  <div class="spread opening">
+    <FullImage
+      src="/images/a-chi-e-rivolto/a-chi-1.webp"
+      alt="Scalinata immersa nella vegetazione rigogliosa"
+      height="var(--image-tall-height)"
+    />
 
-  <SectionCenter>
-    <p class="text-intro">
-      MonFarm Experience nasce per creare connessioni tra luoghi,
-      professionisti e persone che condividono una stessa <em>visione</em>.
-    </p>
-  </SectionCenter>
-
-  <SectionDivider bar={false} />
-
-  <FullImage
-    src="/images/a-chi-e-rivolto/a-chi-2.webp"
-    alt="Dettaglio di un momento condiviso all'aperto"
-    height="var(--image-short-height)"
-  />
-
-  <Section>
-    <h4 class="text-subsection text-subsection--serif">Per strutture immerse nella natura</h4>
-    <p class="text-body--thin">
-      Se gestisci un agriturismo, una tenuta, un relais o uno spazio immerso
-      nella natura e senti il desiderio di ospitare esperienze curate, lente e
-      coerenti con i tuoi valori, MonFarm Experience può diventare un partner
-      con cui progettare insieme.
-    </p>
-    <Button href="/collabora/#strutture" text="Proponi la tua struttura" />
-  </Section>
-
-  <SectionDivider bar={false} />
-
-  <FullImage
-    src="/images/a-chi-e-rivolto/a-chi-3.webp"
-    alt="Falò acceso in un contesto naturale"
-    height="var(--image-mid-height)"
-  />
-
-  <Section>
-    <h4 class="text-subsection text-subsection--serif">Per operatori e facilitatori</h4>
-    <p class="text-body--thin">
-      Se accompagni le persone attraverso pratiche come yoga, movimento dolce,
-      journaling, dialogo guidato o arti espressive, e credi nel valore della
-      co-creazione, potremmo costruire qualcosa insieme.
-    </p>
-    <p class="text-body--thin">
-      Cerco professionisti che lavorino in presenza, con gruppi piccoli e con
-      un approccio umano e non performativo.
-    </p>
-    <p class="text-body--thin">
-      Ogni esperienza nasce dal dialogo e dalla fiducia reciproca.
-    </p>
-    <Button href="/collabora/#operatori" text="Collabora come operatore" />
-  </Section>
-
-  <SectionDivider bar={false} />
-
-  <FullImage
-    src="/images/a-chi-e-rivolto/a-chi-5.jpeg"
-    alt="Gruppo di persone che pratica movimento all'aperto sui tappetini al tramonto"
-    height="var(--image-mid-height)"
-  />
-
-  <Section>
-    <h4 class="text-subsection text-subsection--serif">Per aziende e Team</h4>
-    <p class="text-body--thin">
-      Se cerchi un modo diverso per prenderti cura delle persone che lavorano
-      con te, MonFarm può portare le sue esperienze anche all’interno delle
-      realtà aziendali.
-    </p>
-    <p class="text-body--thin">
-      Organizziamo momenti di pausa, connessione e benessere pensati per gruppi
-      di lavoro: pratiche di movimento e respirazione, esperienze nella natura,
-      attività creative e momenti di condivisione, costruiti in base alle
-      esigenze del team.
-    </p>
-    <p class="text-body--thin">
-      Non il classico team building, ma un’occasione per uscire dalla routine,
-      rallentare e vivere insieme un’esperienza che lasci qualcosa anche dopo
-      essere tornati al lavoro.
-    </p>
-    <Button href="/collabora/#aziende" text="Organizza un'esperienza per il tuo team" />
-  </Section>
-
-  <SectionDivider bar={false} />
-
-  <FullImage
-    src="/images/a-chi-e-rivolto/a-chi-4.webp"
-    alt="Persona in riposo immersa nella natura"
-    height="var(--image-mid-height)"
-  />
-
-  <Section>
-    <h4 class="text-subsection text-subsection--serif">Per chi sente il bisogno di riconnettersi</h4>
-    <p class="text-body--thin">
-      MonFarm Experience è pensato per chi desidera fermarsi, respirare e
-      vivere un'esperienza immersiva nella natura, lontano dai ritmi accelerati.
-    </p>
-    <p class="text-body--thin">
-      Le esperienze vengono comunicate di volta in volta attraverso i canali dedicati.
-    </p>
-    <div class="avviso">
-      <img class="avviso__deco" src="/images/raggi.svg" alt="" width="320" height="340" loading="lazy" aria-hidden="true" />
-      <p class="text-body--thin avviso__text">
-        Questo sito non propone prenotazioni o vendite dirette, ma racconta il
-        progetto e le sue collaborazioni.
+    <SectionCenter>
+      <p class="text-intro">
+        MonFarm Experience nasce per creare connessioni tra luoghi,
+        professionisti e persone che condividono una stessa <em>visione</em>.
       </p>
-    </div>
-  </Section>
+    </SectionCenter>
+  </div>
+
+  <SectionDivider bar={false} />
+
+  <div class="spread reverse">
+    <FullImage
+      src="/images/a-chi-e-rivolto/a-chi-2.webp"
+      alt="Dettaglio di un momento condiviso all'aperto"
+      height="var(--image-short-height)"
+    />
+
+    <Section>
+      <h4 class="text-subsection text-subsection--serif">Per strutture immerse nella natura</h4>
+      <p class="text-body--thin">
+        Se gestisci un agriturismo, una tenuta, un relais o uno spazio immerso
+        nella natura e senti il desiderio di ospitare esperienze curate, lente e
+        coerenti con i tuoi valori, MonFarm Experience può diventare un partner
+        con cui progettare insieme.
+      </p>
+      <Button href="/collabora/#strutture" text="Proponi la tua struttura" />
+    </Section>
+  </div>
+
+  <SectionDivider bar={false} />
+
+  <div class="spread">
+    <FullImage
+      src="/images/a-chi-e-rivolto/a-chi-3.webp"
+      alt="Falò acceso in un contesto naturale"
+      height="var(--image-mid-height)"
+    />
+
+    <Section>
+      <h4 class="text-subsection text-subsection--serif">Per operatori e facilitatori</h4>
+      <p class="text-body--thin">
+        Se accompagni le persone attraverso pratiche come yoga, movimento dolce,
+        journaling, dialogo guidato o arti espressive, e credi nel valore della
+        co-creazione, potremmo costruire qualcosa insieme.
+      </p>
+      <p class="text-body--thin">
+        Cerco professionisti che lavorino in presenza, con gruppi piccoli e con
+        un approccio umano e non performativo.
+      </p>
+      <p class="text-body--thin">
+        Ogni esperienza nasce dal dialogo e dalla fiducia reciproca.
+      </p>
+      <Button href="/collabora/#operatori" text="Collabora come operatore" />
+    </Section>
+  </div>
+
+  <SectionDivider bar={false} />
+
+  <div class="spread reverse">
+    <FullImage
+      src="/images/a-chi-e-rivolto/a-chi-5.jpeg"
+      alt="Gruppo di persone che pratica movimento all'aperto sui tappetini al tramonto"
+      height="var(--image-mid-height)"
+    />
+
+    <Section>
+      <h4 class="text-subsection text-subsection--serif">Per aziende e Team</h4>
+      <p class="text-body--thin">
+        Se cerchi un modo diverso per prenderti cura delle persone che lavorano
+        con te, MonFarm può portare le sue esperienze anche all’interno delle
+        realtà aziendali.
+      </p>
+      <p class="text-body--thin">
+        Organizziamo momenti di pausa, connessione e benessere pensati per gruppi
+        di lavoro: pratiche di movimento e respirazione, esperienze nella natura,
+        attività creative e momenti di condivisione, costruiti in base alle
+        esigenze del team.
+      </p>
+      <p class="text-body--thin">
+        Non il classico team building, ma un’occasione per uscire dalla routine,
+        rallentare e vivere insieme un’esperienza che lasci qualcosa anche dopo
+        essere tornati al lavoro.
+      </p>
+      <Button href="/collabora/#aziende" text="Organizza un'esperienza per il tuo team" />
+    </Section>
+  </div>
+
+  <SectionDivider bar={false} />
+
+  <div class="spread">
+    <FullImage
+      src="/images/a-chi-e-rivolto/a-chi-4.webp"
+      alt="Persona in riposo immersa nella natura"
+      height="var(--image-mid-height)"
+    />
+
+    <Section>
+      <h4 class="text-subsection text-subsection--serif">Per chi sente il bisogno di riconnettersi</h4>
+      <p class="text-body--thin">
+        MonFarm Experience è pensato per chi desidera fermarsi, respirare e
+        vivere un'esperienza immersiva nella natura, lontano dai ritmi accelerati.
+      </p>
+      <p class="text-body--thin">
+        Le esperienze vengono comunicate di volta in volta attraverso i canali dedicati.
+      </p>
+      <div class="avviso">
+        <img class="avviso__deco" src="/images/raggi.svg" alt="" width="320" height="340" loading="lazy" aria-hidden="true" />
+        <p class="text-body--thin avviso__text">
+          Questo sito non propone prenotazioni o vendite dirette, ma racconta il
+          progetto e le sue collaborazioni.
+        </p>
+      </div>
+    </Section>
+  </div>
+
 </Layout>
 
 <style>
