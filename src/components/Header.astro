@@ -39,6 +39,12 @@ const navItems = [
 
     <!-- Spacer per bilanciare il burger -->
     <div class="header__spacer" aria-hidden="true"></div>
+    <nav class="desktop-nav" aria-label="Navigazione principale">
+      {navItems.slice(1).map(({ href, label }) => (
+        <a href={href}>{href === '/a-chi-e-rivolto/' ? 'A chi è rivolto' : label}</a>
+      ))}
+      <a href="/contatti/">Contatti</a>
+    </nav>
 
   </div>
 </header>
@@ -213,6 +219,23 @@ const navItems = [
   padding-block: 1rem;
   font-size: 1.1rem;
 }
+.desktop-nav { display: none; }
+@media (min-width: 1024px) {
+  .site-header { width: 100%; }
+  .header__inner { max-width: min(88%, 1320px); padding: 0; height: 100px; }
+  .header__burger, .header__spacer { display: none; }
+  .header__logo { position: static; transform: none; }
+  .header__logo img { height: 64px; }
+  .desktop-nav { display: flex; align-items: center; gap: clamp(24px, 3vw, 56px); }
+  .desktop-nav a { font: 500 15px var(--font-sans); color: var(--color-brown); text-decoration: none; }
+  .desktop-nav a:hover { text-decoration: underline; text-underline-offset: 6px; }
+  .desktop-nav a:last-child { padding: 13px 28px; border: 1px solid; border-radius: 40px; }
+}
+@media (min-width: 744px) and (max-width: 1023px) {
+  .site-header, .mobile-menu { width: 100%; }
+  .header__inner { max-width: 90%; padding: 0; height: 82px; }
+  .mobile-menu__inner { width: min(100%, 560px); margin-inline: auto; }
+}
 </style>
 
 <script>
@@ -236,6 +259,9 @@ const navItems = [
 
   burger.addEventListener('click', openMenu);
   closeBtn.addEventListener('click', closeMenu);
+  matchMedia('(min-width: 1024px)').addEventListener('change', ({ matches }) => {
+    if (matches && !menu.hidden) closeMenu();
+  });
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && !menu.hidden) closeMenu();

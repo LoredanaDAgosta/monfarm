@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import '../styles/home.css';
 import SectionDivider from '../components/SectionDivider.astro';
 import Button from '../components/Button.astro';
 import SectionCenter from '../components/SectionCenter.astro';
@@ -11,20 +12,28 @@ import Section from '../components/Section.astro';
   title="Home"
   description="MonFarm Experience — Un format di esperienze immersive nella natura, nato per creare connessioni autentiche tra luoghi, persone e pratiche consapevoli."
 >
-  <SectionCenter>
-    <p class="text-intro">
-      Un format di esperienze immersive nella natura,
-      nato per creare <em>connessioni autentiche</em> tra luoghi,
-      persone e pratiche consapevoli.
-    </p>
-  </SectionCenter>
+  <div class="home-hero">
+    <SectionCenter>
+      <p class="text-intro">
+        Un format di esperienze immersive nella natura,
+        nato per creare <em>connessioni autentiche</em> tra luoghi,
+        persone e pratiche consapevoli.
+      </p>
+      <div class="home-heading">
+        <h1 class="text-intro">Un format di esperienze immersive nella natura</h1>
+        <p class="text-intro home-detail">Nato per creare <em>connessioni autentiche</em> tra luoghi,
+          persone e pratiche consapevoli.</p>
+      </div>
+      <a class="home-link" href="/il-format/">Scopri il format <span aria-hidden="true">→</span></a>
+    </SectionCenter>
 
-  <FullImage
-    src="/images/home/home-1.webp"
-    alt="Gruppo di persone in cerchio durante un'esperienza MonFarm nella natura"
-    height="var(--image-wide-height)"
-    loading="eager"
-  />
+    <FullImage
+      src="/images/home/home-1.webp"
+      alt="Gruppo di persone in cerchio durante un'esperienza MonFarm nella natura"
+      height="var(--image-wide-height)"
+      loading="eager"
+    />
+  </div>
 
   <SectionCenter bg="olive">
     <p class="text-display text-display--md">
@@ -32,124 +41,132 @@ import Section from '../components/Section.astro';
     </p>
   </SectionCenter>
 
-  <Section compact>
-    <p class="text-display text-display--md text-center">
-      Un <em>progetto fatto con cura</em>,<br />non un evento.
-    </p>
-  </Section>
+  <div class="home-story">
+    <Section compact>
+      <p class="text-display text-display--md text-center">
+        Un <em>progetto fatto con cura</em>,<br />non un evento.
+      </p>
+    </Section>
 
-  <FullImage
-    src="/images/home/home-2.webp"
-    alt="Piccolo gruppo di persone sedute attorno a un tavolo durante un'esperienza MonFarm"
-    height="var(--image-mid-height)"
-  />
-
-  <Section>
-    <p>
-      MonFarm Experience nasce dal desiderio di rallentare e tornare
-      all'<strong>essenziale</strong>.
-    </p>
-    <p>
-      È un format che unisce natura, presenza e pratiche esperienziali,
-      progettato per essere ospitato in luoghi che condividono la
-      stessa <strong>visione</strong>.
-    </p>
-    <p>
-      Ogni esperienza viene pensata come un insieme armonico: il luogo,
-      le persone, le pratiche e il tempo si intrecciano per generare
-      uno spazio autentico di <strong>ascolto</strong> e <strong>connessione</strong>.
-    </p>
-  </Section>
-
-  <SectionCenter bg="olive-light" align="left">
-    <p class="text-display">Un approccio lento,<br />umano<br />e curato.</p>
-    <img
-      src="/images/unapprocciolento.svg"
-      alt=""
-      class="approccio-lento__flower"
-      width="549"
-      height="131"
-      loading="lazy"
-      aria-hidden="true"
+    <FullImage
+      src="/images/home/home-2.webp"
+      alt="Piccolo gruppo di persone sedute attorno a un tavolo durante un'esperienza MonFarm"
+      height="var(--image-mid-height)"
     />
-  </SectionCenter>
 
-  <FullImage
-    src="/images/home/home-3.webp"
-    alt="Terrazza al tramonto con luci e sedie, atmosfera raccolta"
-    height="var(--image-tall-height)"
-  />
+    <Section>
+      <p>
+        MonFarm Experience nasce dal desiderio di rallentare e tornare
+        all'<strong>essenziale</strong>.
+      </p>
+      <p>
+        È un format che unisce natura, presenza e pratiche esperienziali,
+        progettato per essere ospitato in luoghi che condividono la
+        stessa <strong>visione</strong>.
+      </p>
+      <p>
+        Ogni esperienza viene pensata come un insieme armonico: il luogo,
+        le persone, le pratiche e il tempo si intrecciano per generare
+        uno spazio autentico di <strong>ascolto</strong> e <strong>connessione</strong>.
+      </p>
+    </Section>
+  </div>
 
-  <Section bg="olive">
-    <p class="text-value">Cura</p>
-    <p>
-      Ogni dettaglio viene pensato con attenzione: dalla scelta del luogo
-      alla composizione del gruppo, fino alla qualità della presenza condivisa.
-    </p>
+  <div class="home-landscape">
+    <SectionCenter bg="olive-light" align="left">
+      <p class="text-display">Un approccio lento,<br />umano<br />e curato.</p>
+      <img
+        src="/images/unapprocciolento.svg"
+        alt=""
+        class="approccio-lento__flower"
+        width="549"
+        height="131"
+        loading="lazy"
+        aria-hidden="true"
+      />
+    </SectionCenter>
 
-    <p class="text-value">Co-creazione</p>
-    <p>
-      Le esperienze nascono dal dialogo tra struttura, operatori e partecipanti.
-      Non sono format rigidi, ma processi vivi.
-    </p>
+    <FullImage
+      src="/images/home/home-3.webp"
+      alt="Terrazza al tramonto con luci e sedie, atmosfera raccolta"
+      height="var(--image-tall-height)"
+    />
+  </div>
 
-    <p class="text-value">Piccoli gruppi</p>
-    <p>
-      Crediamo nel valore dell'intimità e della qualità relazionale.
-      Lavoriamo con numeri contenuti per preservare autenticità e profondità.
-    </p>
-  </Section>
+  <div class="home-values">
+    <Section bg="olive">
+      <p class="text-value">Cura</p>
+      <p>
+        Ogni dettaglio viene pensato con attenzione: dalla scelta del luogo
+        alla composizione del gruppo, fino alla qualità della presenza condivisa.
+      </p>
 
-  <SectionCenter>
-    <p class="text-display">A chi si rivolge MonFarm Experience</p>
-  </SectionCenter>
+      <p class="text-value">Co-creazione</p>
+      <p>
+        Le esperienze nascono dal dialogo tra struttura, operatori e partecipanti.
+        Non sono format rigidi, ma processi vivi.
+      </p>
 
-  <SectionDivider />
+      <p class="text-value">Piccoli gruppi</p>
+      <p>
+        Crediamo nel valore dell'intimità e della qualità relazionale.
+        Lavoriamo con numeri contenuti per preservare autenticità e profondità.
+      </p>
+    </Section>
+  </div>
 
-  <Section compact>
-    <h4 class="text-subsection">Strutture immerse nella natura</h4>
-    <p>
-      Agriturismi, tenute, relais e luoghi che desiderano ospitare esperienze
-      curate e coerenti con i propri valori.
-    </p>
-  </Section>
+  <div class="home-audience">
+    <SectionCenter>
+      <p class="text-display">A chi si rivolge MonFarm Experience</p>
+    </SectionCenter>
 
-  <FullImage
-    src="/images/home/home-4.webp"
-    alt="Piscina circondata da alberi e sedie, atmosfera rilassante"
-    height="var(--image-mid-height)"
-  />
+    <SectionDivider />
 
-  <SectionDivider />
+    <Section compact>
+      <h4 class="text-subsection">Strutture immerse nella natura</h4>
+      <p>
+        Agriturismi, tenute, relais e luoghi che desiderano ospitare esperienze
+        curate e coerenti con i propri valori.
+      </p>
+    </Section>
 
-  <Section compact>
-    <h4 class="text-subsection">Operatori e facilitatori</h4>
-    <p>
-      Professionisti che accompagnano le persone attraverso pratiche corporee,
-      espressive o di consapevolezza.
-    </p>
-  </Section>
+    <FullImage
+      src="/images/home/home-4.webp"
+      alt="Piscina circondata da alberi e sedie, atmosfera rilassante"
+      height="var(--image-mid-height)"
+    />
 
-  <FullImage
-    src="/images/home/home-5.webp"
-    alt="Donna che cammina nella natura"
-    height="var(--image-mid-height)"
-  />
+    <SectionDivider />
 
-  <SectionDivider />
+    <Section compact>
+      <h4 class="text-subsection">Operatori e facilitatori</h4>
+      <p>
+        Professionisti che accompagnano le persone attraverso pratiche corporee,
+        espressive o di consapevolezza.
+      </p>
+    </Section>
 
-  <Section compact>
-    <h4 class="text-subsection">Persone e gruppi</h4>
-    <p>
-      Chi sente il bisogno di fermarsi, respirare e riconnettersi in un contesto autentico.
-    </p>
-  </Section>
+    <FullImage
+      src="/images/home/home-5.webp"
+      alt="Donna che cammina nella natura"
+      height="var(--image-mid-height)"
+    />
 
-  <FullImage
-    src="/images/home/home-6.webp"
-    alt="Persona in meditazione sull'erba"
-    height="var(--image-mid-height)"
-  />
+    <SectionDivider />
+
+    <Section compact>
+      <h4 class="text-subsection">Persone e gruppi</h4>
+      <p>
+        Chi sente il bisogno di fermarsi, respirare e riconnettersi in un contesto autentico.
+      </p>
+    </Section>
+
+    <FullImage
+      src="/images/home/home-6.webp"
+      alt="Persona in meditazione sull'erba"
+      height="var(--image-mid-height)"
+    />
+  </div>
 
   <SectionCenter bg="olive">
     <div class="cta-pull">

@@ -4,6 +4,7 @@ import Footer from '../components/Footer.astro';
 import ScrollToTop from '../components/ScrollToTop.astro';
 import '../styles/global.css';
 import '../styles/typography.css';
+import '../styles/interne.css';
 
 interface Props {
   title: string;
@@ -65,7 +66,7 @@ const imageURL = new URL(image, Astro.site).href;
   </head>
   <body>
     <Header />
-    <main id="main-content">
+    <main id="main-content" data-page={Astro.url.pathname.split("/")[1]}>
       <slot />
     </main>
     <Footer />

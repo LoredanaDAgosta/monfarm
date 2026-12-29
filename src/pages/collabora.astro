@@ -59,7 +59,7 @@ const passaggiAziende = [
     </p>
   </SectionCenter>
 
-  <div id="strutture" class="anchor">
+  <div id="strutture" class="anchor spread">
     <FullImage
       src="/images/collabora/collabora-1.webp"
       alt="Tavola apparecchiata all'aperto sotto un ombrellone, atmosfera curata"
@@ -92,7 +92,7 @@ const passaggiAziende = [
     </Section>
   </div>
 
-  <div id="operatori" class="anchor">
+  <div id="operatori" class="anchor spread">
     <FullImage
       src="/images/collabora/collabora-2.webp"
       alt="Musicista con arpa in un prato durante un'esperienza MonFarm"
@@ -117,7 +117,7 @@ const passaggiAziende = [
     </Section>
   </div>
 
-  <div id="aziende" class="anchor">
+  <div id="aziende" class="anchor spread">
     <FullImage
       src="/images/collabora/collabora-4.jpeg"
       alt="Persone sdraiate sui tappetini in un prato con le colline sullo sfondo"
@@ -166,30 +166,33 @@ const passaggiAziende = [
     </Section>
   </div>
 
-  <FullImage
-    src="/images/collabora/collabora-3.webp"
-    alt="Gruppo di persone sedute in cerchio su sedie in un prato"
-    height="var(--image-mid-height)"
-  />
+  <div class="spread closing">
+    <FullImage
+      src="/images/collabora/collabora-3.webp"
+      alt="Gruppo di persone sedute in cerchio su sedie in un prato"
+      height="var(--image-mid-height)"
+    />
 
-  <SectionDivider />
+    <SectionDivider />
 
-  <Section>
-    <p class="text-display text-center">Un approccio basato sulla <em>fiducia</em>.</p>
-    <p class="text-body--thin">
-      Ogni collaborazione nasce da un incontro e da una visione condivisa.
-    </p>
-    <p class="text-body--thin">
-      Il processo prevede ascolto, confronto e progettazione congiunta.
-      <em>Non esistono format preconfezionati</em>: ogni esperienza è costruita
-      nel rispetto del luogo, delle persone e dei tempi.
-    </p>
+    <Section>
+      <p class="text-display text-center">Un approccio basato sulla <em>fiducia</em>.</p>
+      <p class="text-body--thin">
+        Ogni collaborazione nasce da un incontro e da una visione condivisa.
+      </p>
+      <p class="text-body--thin">
+        Il processo prevede ascolto, confronto e progettazione congiunta.
+        <em>Non esistono format preconfezionati</em>: ogni esperienza è costruita
+        nel rispetto del luogo, delle persone e dei tempi.
+      </p>
 
-    <h4 class="text-subsection">Raccontami chi sei</h4>
-    <p class="text-body--thin">
-      Scrivimi per presentarmi il tuo spazio o il tuo lavoro.
-      Il primo passo è una conversazione.
-    </p>
-    <Button href="/contatti/" text="Vai ai contatti" />
-  </Section>
+      <h4 class="text-subsection">Raccontami chi sei</h4>
+      <p class="text-body--thin">
+        Scrivimi per presentarmi il tuo spazio o il tuo lavoro.
+        Il primo passo è una conversazione.
+      </p>
+      <Button href="/contatti/" text="Vai ai contatti" />
+    </Section>
+  </div>
+
 </Layout>
